@@ -2,11 +2,11 @@
 declare(strict_types=1);
 
 return [
-    'host' => '127.0.0.1',
+    'host' => 'sql104.infinityfree.com',
     'port' => '3306',
-    'database' => 'student_management_system',
-    'username' => 'root',
-    'password' => '',
+    'database' => 'if0_42364421_student_management_system',
+    'username' => 'if0_42364421',
+    'password' => 'jlvbQP7jXMO',
     'charset' => 'utf8mb4',
 ];
 
